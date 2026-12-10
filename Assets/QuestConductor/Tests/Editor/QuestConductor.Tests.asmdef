@@ -1,0 +1,7 @@
+{
+  "name": "QuestConductor.Tests",
+  "references": ["QuestConductor.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

@@ -1,0 +1,6 @@
+{
+  "name": "QuestConductor.Editor",
+  "references": ["QuestConductor.Runtime", "Unity.InputSystem"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

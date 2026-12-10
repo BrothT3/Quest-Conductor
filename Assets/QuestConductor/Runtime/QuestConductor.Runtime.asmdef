@@ -1,0 +1,6 @@
+{
+  "name": "QuestConductor.Runtime",
+  "rootNamespace": "QuestConductor",
+  "references": ["Unity.InputSystem"],
+  "autoReferenced": true
+}

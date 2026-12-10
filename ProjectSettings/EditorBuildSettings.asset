@@ -1,0 +1,10 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes: []
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 3ba5418e357160246a8ba03334f82797, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 70dffa0c4bdab6045b4fd7d527a4f450, type: 2}
